@@ -144,6 +144,8 @@ nav,
 
 /* NEW: Google Scholar icon color */
 .gs{ background: #4285F4; } /* Google blue */
+.kl{ background: #ffffff; border: 1px solid rgba(0,0,0,0.08); }
+.kl img{ width: 40px; height: 40px; display:block; }
 
 .icon-btn svg path{ fill: white; }
 
@@ -285,6 +287,11 @@ nav,
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M4.98 3.5A2.48 2.48 0 1 1 5 8.46a2.48 2.48 0 0 1-.02-4.96zM3 21h4V9H3v12zm7 0h4v-6.3c0-1.7.3-3.3 2.4-3.3 2.1 0 2.1 1.9 2.1 3.4V21h4v-7c0-3.4-.7-6-4.7-6-1.9 0-3.2 1-3.7 2h-.1V9h-3.8v12z"/>
             </svg>
+          </a>
+
+          <!-- Kovac Lab -->
+          <a class="icon-btn kl" href="https://foodscience.psu.edu/research/labs/kovac" target="_blank" rel="noopener" aria-label="Kovac Lab">
+            <img src="/assets/img/kovac-lab-mark.png" alt="Kovac Lab logo" width="40" height="40">
           </a>
 
           <!-- NEW: Google Scholar -->
