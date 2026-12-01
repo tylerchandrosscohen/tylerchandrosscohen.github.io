@@ -82,6 +82,21 @@ permalink: /posters/
 
 <div class="poster-grid">
 
+  <a class="poster-card" href="/assets/posters/ASMBig2026.pdf" target="_blank" rel="noopener">
+    <div class="poster-image-wrap">
+      <img class="poster-image" src="/assets/posters/thumbnails/ASMBig2026.jpg" alt="Thumbnail of ASM BIG 2026 poster">
+    </div>
+    <div class="poster-content">
+      <div class="poster-title">
+        Culture-independent detection of <em>Staphylococcus aureus</em> using multiple displacement amplification and CRISPR-Cas9 coupled with Nanopore sequencing
+      </div>
+      <div class="poster-meta">ASM BIG • 2026</div>
+      <span class="poster-tag">Nanopore</span>
+      <span class="poster-tag">CRISPR-Cas9</span>
+      <div class="poster-link">Open full poster</div>
+    </div>
+  </a>
+
   <a class="poster-card" href="/assets/posters/FOODMICRO2026.pdf" target="_blank" rel="noopener">
     <div class="poster-image-wrap">
       <img class="poster-image" src="/assets/posters/thumbnails/FOODMICRO2026.jpg" alt="Thumbnail of FoodMicro 2026 poster">
