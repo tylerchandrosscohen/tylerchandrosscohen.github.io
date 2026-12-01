@@ -359,11 +359,11 @@ nav,
       </figure>
 
       <figure class="photo-card">
-        <div class="photo-img" data-full="/assets/img/photo3.jpg">
-          <img src="/assets/img/photo3.jpg" alt="Kovac Lab out for dinner">
+        <div class="photo-img" data-full="/assets/img/kovac-lab-reunion-2026.jpg">
+          <img src="/assets/img/kovac-lab-reunion-2026.jpg" alt="Kovac Lab reunion 2026">
         </div>
         <figcaption class="photo-cap">
-          Kovac Lab out for dinner.
+          Kovac Lab reunion 2026.
         </figcaption>
       </figure>
 
